@@ -73,3 +73,10 @@ Ghosh, S. (2024). *Sequence-based analysis of antimicrobial peptide databases to
 This portfolio edition was organized in November 2026 from the supplied 2024 dissertation. Research authorship is attributed to the dissertation author; the repository contains later transcription and documentation work. See [source notes](docs/source_notes.md).
 
 No new license is granted by this archival edition. Rights in third-party material remain with their respective owners.
+
+## Companion Research Repositories
+
+- [Antimicrobial Peptide Dataset Curation](https://github.com/sayanighosh-bio/amp-dataset-curation)
+- [Peptide Spaced Residue Analysis](https://github.com/sayanighosh-bio/peptide-spaced-residue-analysis)
+
+[View full academic research portfolio](https://github.com/sayanighosh-bio)
